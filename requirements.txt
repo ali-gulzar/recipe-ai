@@ -10,6 +10,6 @@ cachetools==8.0.5
 python-jose[cryptography]==3.5.0
 passlib==1.9.5
 mysql-connector-python==26.10.0
-bcrypt==5.0.0
+bcrypt==5.1.0
 pydantic[email]==2.14.4
 requests==2.34.2
