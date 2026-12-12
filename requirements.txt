@@ -1,4 +1,4 @@
-fastapi==0.167.0
+fastapi==0.168.0
 mangum==0.22.0
 python-multipart==0.0.34
 black==26.12.0
